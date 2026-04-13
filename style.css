@@ -1,0 +1,117 @@
+@import url("https://unpkg.com/reset-css/reset.css");
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+header{
+    max-width: 1170px;
+    margin: auto;
+}
+.clearfix {
+    clear: both;
+}
+.row-split {
+    background-color: rgb(205, 211, 211);
+    width: 100%;
+    border: 2px rgb(104, 104, 104) solid;
+    margin: 15px 0 15px 0;
+    height: 100px;
+}
+.item-left {
+    width: 180px;
+    height: 50px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px;
+    float: left;
+}
+
+.item-right {
+    width: 180px;
+    height: 50px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px;
+    float: right;
+}
+.row-multi {
+    background-color: rgb(205, 211, 211);
+    width: 100%;
+    border: 2px rgb(104, 104, 104) solid;
+    margin: 0 0 15px 0;
+    height: 100px;
+}
+.item-end {
+    width: 180px;
+    height: 50px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px;
+    float: right;
+}
+.item-start {
+    width: 180px;
+    height: 50px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px;
+    float: left;
+}
+.row-featured {
+    background-color: rgb(205, 211, 211);
+    width: 100%;
+    border: 2px rgb(104, 104, 104) solid;
+    margin: 0 0 15px 0;
+    height: 198px;
+}
+.card-large {
+    float: right;
+    width: 188px;
+    height: 150px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px;
+}
+.side-column {
+    float: right;
+    margin-left: 15px;
+}
+.card-mini {
+    width: 180px;
+    height: 62px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px 23px 23px 0;
+}
+.row-offset {
+    background-color: rgb(205, 211, 211);
+    width: 100%;
+    border: 2px rgb(104, 104, 104) solid;
+    margin: 0 0 15px 0;
+    height: 198px;
+}
+.stack-main {
+    float: right;
+    width: 188px;
+    height: 150px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px;
+}
+.stack-column {
+    float: right;
+    margin-left: 15px;
+}
+.stack-item {
+    width: 180px;
+    height: 62px;
+    background-color: rgb(132, 133, 133);
+    border: 2px rgb(26, 25, 25) solid;
+    margin: 23px 23px 23px 0;
+}
+.offset-content {
+    margin-left: 30%;
+    margin-right: 30%;
+}
